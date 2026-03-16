@@ -756,7 +756,7 @@ const categories = [
     type: "image",
     title: "👯 Best Friends",
     cover: "/photos/pic2.jpeg",
-    items: ["/photos/pic5.jpeg","/photos/pic4.jpeg","/photos/pic117.jpeg", "/photos/pic6.jpeg", "/photos/pic19.jpeg","/photos/pic21.jpeg","/photos/pic22.jpeg", "/photos/pic6.jpeg", "/photos/pic7.jpeg","/photos/pic8.jpeg","/photos/pic2.jpeg", "/photos/pic4.jpeg", "/photos/pic5.jpeg"],
+    items: ["/photos/pic5.jpeg","/photos/pic4.jpeg","/photos/pic17.jpeg", "/photos/pic18.jpeg", "/photos/pic19.jpeg","/photos/pic21.jpeg","/photos/pic22.jpeg", "/photos/pic6.jpeg", "/photos/pic7.jpeg","/photos/pic8.jpeg","/photos/pic2.jpeg", "/photos/pic4.jpeg", "/photos/pic5.jpeg"],
   },
   {
     id: "family",
